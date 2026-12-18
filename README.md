@@ -1,5 +1,10 @@
 # Developing a Neural Network Classification Model
 
+```
+Name : Sumithkannan V
+Reg. No : 212224210023
+```
+
 ## AIM
 To develop a neural network classification model for the given dataset.
 
@@ -16,68 +21,40 @@ Include the neural network model diagram.
 ## DESIGN STEPS
 ### STEP 1: 
 
-Write your own steps
+Write your own stepsLoad and Preprocess the Dataset:
 
+Import the required libraries, load the dataset, handle missing values, encode categorical variables, and normalize the features.
 ### STEP 2: 
 
+Split the Dataset:
 
+Divide the dataset into training and testing sets.
 
 ### STEP 3: 
 
+Build the Neural Network:
 
+Create a Sequential model with an input layer, hidden layers using ReLU activation, and an output layer with Softmax activation for the four customer segments.
 
 ### STEP 4: 
 
+Train the Model:
 
+Compile the model using the Adam optimizer and categorical cross-entropy loss function, then train it using the training data.
 
 ### STEP 5: 
 
+Evaluate and Predict:
 
-
-### STEP 6: 
-
-
-
-
+Evaluate the model on the test dataset, measure its accuracy, and use it to predict the customer segment (A, B, C, or D) for new customers.
 
 ## PROGRAM
 
-### Name:
-
-### Register Number:
 
 ```python
-class PeopleClassifier(nn.Module):
-    def __init__(self, input_size):
-        super(PeopleClassifier, self).__init__()
-        #Include your code here
-
-
-
-    def forward(self, x):
-        #Include your code here
-        
-# Initialize the Model, Loss Function, and Optimizer
-
-def train_model(model, train_loader, criterion, optimizer, epochs):
-    #Include your code here
-
-```
-
-### Dataset Information
-Include screenshot of the dataset.
-
-### OUTPUT
-
-## Confusion Matrix
-
-Include confusion matrix here
-
-## Classification Report
-Include classification report here
-
-### New Sample Data Prediction
-Include your sample input and output here
-
-## RESULT
-Include your result here
+import torch
+import torch.nn as nn
+import torch.optim as optim
+import torch.nn.functional as F
+import seaborn as sns
+from sklearn.model_selection import train_test_split
